@@ -38,7 +38,7 @@
 
 2. **Piece Recognition**
    - Framework: CoreML.
-   - Model: Fine-tuned MobileNet for classifying chessboard squares.
+   - Model: Fine-tuned Yolo for classifying chessboard squares.
    - Input: Individual square images.
    - Output: Class labels (e.g., empty, white_pawn, black_queen).
 
@@ -74,6 +74,7 @@
    - Define the architecture for ML model and app integration.
 
 3. **Phase 2: Development (8 weeks)**
+   - Design and implement the app interface.
    - Implement chessboard detection and piece recognition.
    - Integrate ARKit for camera functionality.
 
