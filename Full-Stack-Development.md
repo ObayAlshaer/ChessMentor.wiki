@@ -1,0 +1,1 @@
+## This page will track the changes in the full stack development of ChessMentor. 
