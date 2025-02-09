@@ -100,6 +100,7 @@ To develop an iOS application that uses machine learning to analyze real-life ch
    - Define ML model architecture.
 
 2. **Phase 2: Development (8 weeks)**
+   - Design and implement the user interface.
    - Implement chessboard detection and piece recognition.
    - Integrate Stockfish API.
 
@@ -134,7 +135,7 @@ To develop an iOS application that uses machine learning to analyze real-life ch
 
 ## **Team Roles**
 1. **ML Engineer**
-   - Train and fine-tune the MobileNet model.
+   - Train and fine-tune the Yolo model.
    - Implement CoreML integration.
 
 2. **iOS Developer**
@@ -170,5 +171,4 @@ To develop an iOS application that uses machine learning to analyze real-life ch
 
 ## **Appendix**
 - [Stockfish Chess Engine Documentation](https://stockfishchess.org/)
-- [MobileNet Paper](https://arxiv.org/abs/1704.04861)
 - [Apple CoreML Documentation](https://developer.apple.com/documentation/coreml)
