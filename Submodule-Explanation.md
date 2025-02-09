@@ -1,3 +1,5 @@
 In Git, submodules are a way to include and manage external repositories within your own project. This is particularly useful when your project depends on other projects or libraries that are developed and maintained separately. Instead of copying the external code directly into your repository, you can link to it as a submodule.
 
 In the context of the ChessMentor repository, we've added the [ChessMentor-ML](https://github.com/ObayAlshaer/ChessMentor-ML.git) repository as a submodule. This allows the main project to keep track of the machine learning-related code (ChessMentor-ML) without merging it directly into the repository’s main codebase. By using a submodule, we can keep both repositories independent while still easily managing them together.
+
+The ChessMentor repository will be for the main full stack app development. 
