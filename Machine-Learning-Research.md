@@ -1,0 +1,1 @@
+## This page will track all research and development phases for the machine aspects of the ChessMentor application. 
