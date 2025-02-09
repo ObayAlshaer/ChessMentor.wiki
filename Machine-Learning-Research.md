@@ -1,1 +1,1 @@
-## This page will track all research and development phases for the machine aspects of the ChessMentor application. 
+## This page will track all R&D phases for the ML aspects of the ChessMentor application. 
