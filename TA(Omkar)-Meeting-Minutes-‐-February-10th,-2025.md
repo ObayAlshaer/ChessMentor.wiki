@@ -1,0 +1,4 @@
+- Spoke about the initial overview of the project. 
+- Explained that the project consists of two components; the full stack side and the machine learning side. 
+- Explained the tech stack we plan on using for the project. 
+- Updates on client-side requirements. 
