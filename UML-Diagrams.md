@@ -1,4 +1,4 @@
-# Class Diagram
+# Class Diagram (UI Components)
 ![image](https://github.com/user-attachments/assets/78505e43-b36b-4098-9ccd-9d838b77c8c4)
 
 # Use Case Diagram
