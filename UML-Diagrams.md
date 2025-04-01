@@ -4,7 +4,7 @@
 ## Use Case Diagram:
 ![image](https://github.com/user-attachments/assets/483daf84-9e7d-4832-8ae5-7dc5886353d6)
 
-## Sequence diagrams for generic use cases
+## Sequence diagrams for application use cases
 
 ### Register:
 ![image](https://github.com/user-attachments/assets/783566e4-2e66-47b5-8222-176ac52c4cc9)
