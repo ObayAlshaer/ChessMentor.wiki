@@ -54,7 +54,7 @@ To develop an iOS application that uses machine learning to analyze real-life ch
    - The system shall provide real-time feedback on chessboard detection success or failure.
 
 4. **Privacy**
-   - All image recognition and processing shall be performed locally on the device. 
+   - Image processing shall be performed locally on the device. 
    - The system shall not upload images or user data to a server.
 
 5. **Maintainability**
