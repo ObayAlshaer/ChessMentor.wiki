@@ -6,7 +6,7 @@ ChessMentor
 ---
 
 ## **Objective**
-To develop an iOS application that uses machine learning to analyze real-life chessboards, convert them into a digital representation, and suggest the best possible move using a pre-built chess engine API.
+To develop an iOS application that uses machine learning to analyze digital chessboards, convert them into a digital representation, and suggest the best possible move using a pre-built chess engine API.
 
 ---
 
@@ -32,7 +32,6 @@ To develop an iOS application that uses machine learning to analyze real-life ch
    - The system shall perform all image recognition and move analysis on-device without requiring an internet connection.
 
 6. **Accessibility**
-   - The system shall support text-to-speech functionality for suggested moves.
    - The system shall ensure the UI is intuitive for users with varying levels of chess expertise.
 
 ### **Platform and Device Compatibility**
@@ -44,7 +43,7 @@ To develop an iOS application that uses machine learning to analyze real-life ch
 ## **Non-Functional Requirements**
 1. **Performance**
    - Chessboard detection shall be completed within 2 seconds per frame.
-   - Move suggestion processing shall have a latency of less than 1 second.
+   - Move suggestion processing shall have a latency of less than 5 second.
 
 2. **Accuracy**
    - The system shall achieve a chessboard detection accuracy of at least 95%.
@@ -95,20 +94,20 @@ To develop an iOS application that uses machine learning to analyze real-life ch
 ---
 
 ## **Project Timeline**
-1. **Phase 1: Research and Planning (2 weeks)**
+1. **Phase 1: Research and Planning (4 weeks)**
    - Dataset collection and analysis.
    - Define ML model architecture.
 
-2. **Phase 2: Development (8 weeks)**
+2. **Phase 2: Development (16 weeks)**
    - Design and implement the user interface.
    - Implement chessboard detection and piece recognition.
    - Integrate Stockfish API.
 
-3. **Phase 3: Testing and Optimization (4 weeks)**
+3. **Phase 3: Testing and Optimization (8 weeks)**
    - Evaluate accuracy and performance under diverse conditions.
    - Conduct user testing and collect feedback.
 
-4. **Phase 4: Deployment (2 weeks)**
+4. **Phase 4: Deployment (4 weeks)**
    - Publish the app on the App Store.
    - Create documentation and marketing materials.
 
@@ -136,7 +135,6 @@ To develop an iOS application that uses machine learning to analyze real-life ch
 ## **Team Roles**
 1. **ML Engineer**
    - Train and fine-tune the Yolo model.
-   - Implement CoreML integration.
 
 2. **iOS Developer**
    - Build the app UI using SwiftUI.
@@ -151,7 +149,7 @@ To develop an iOS application that uses machine learning to analyze real-life ch
 ---
 
 ## **Budget and Resources**
-- **Development Tools**: Free (Xcode, TensorFlow, CoreML).
+- **Development Tools**: Free (Xcode, TensorFlow).
 - **Dataset Costs**: None (use publicly available datasets or generate manually).
 - **Testing Devices**: iPhone 16 (or similar), iPad.
 
