@@ -20,6 +20,7 @@
 | Week 14  | Apr 7–13       | 📢 **Presentation Week**                                                        | All Team                          | First-phase capstone presentation.                                        |
 | Week 15  | Apr 14–20      | Feedback Processing + Wiki Documentation Update                                | All Team                          | Add architecture diagrams, FEN validation explanation to wiki.            |
 
+## ✅ Phase 2: Real-Time AR Development (September–December 2025)
 <html>
 <head>
 
@@ -27,7 +28,6 @@
 <body>
 
 
-<p class="p2"><span class="s2"><h3><b>✅ Phase 2: Real-Time AR Development (September–December 2025)</b></h3></span></p>
 
 
 
