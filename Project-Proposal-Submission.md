@@ -37,7 +37,6 @@
    - Output: Cropped, aligned 8x8 chessboard image.
 
 2. **Piece Recognition**
-   - Framework: CoreML.
    - Model: Fine-tuned Yolo for classifying chessboard squares.
    - Input: Individual square images.
    - Output: Class labels (e.g., empty, white_pawn, black_queen).
@@ -60,14 +59,13 @@
 | Privacy concerns              | Perform all processing on-device; no images are uploaded to a server. |
 
 ## Legal and Social Issues
-- **Privacy:** Ensure on-device processing to maintain user privacy.
 - **Accessibility:** Incorporate features like text-to-speech for visually impaired users.
 - **Ethics:** Avoid using proprietary datasets without permission.
 
 ## Initial Plans for First Release
 1. **Tool Setup**
    - Use Xcode for app development.
-   - Integrate CoreML and Stockfish APIs.
+   - Integrate Roboflow and Stockfish APIs.
 
 2. **Phase 1: Research and Planning (2 weeks)**
    - Collect and analyze datasets.
